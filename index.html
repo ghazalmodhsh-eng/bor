@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHAFRA — Luxury Barbershop &amp; Shave Parlour | Portfolio Concept</title>
+<meta name="description" content="SHAFRA is a concept luxury barbershop design built as a portfolio piece. Precision cuts, straight razor shaves and skin rituals, presented as a UX/UI case study.">
+<meta name="theme-color" content="#0b0b0a">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.preloader,.cursor,.cursor__ring,.progress{display:none!important}</style></noscript>
+</head>
+
+<body>
+
+<!-- ===================== DEMO BANNER — PORTFOLIO ======================= -->
+<div class="demo-banner" role="note" aria-label="Demo notice">
+  <span class="demo-banner__dot" aria-hidden="true"></span>
+  <span>Concept design · Demo only — no real reservations are processed</span>
+</div>
+
+<!-- ============================== PRELOADER ============================= -->
+<div class="preloader" id="preloader">
+  <div class="preloader__curtains" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="preloader__inner">
+    <div class="preloader__mono" id="preMono">SHAFRA<i>.</i></div>
+    <p class="preloader__sub ui" id="preSub">Barbershop &amp; Shave Parlour · Est. 1998</p>
+    <div class="preloader__bar"><i id="preBar"></i></div>
+    <p class="preloader__count" id="preCount">00</p>
+  </div>
+</div>
+
+<!-- =============================== OVERLAYS ============================= -->
+<div class="grain" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="cursor" id="cursorDot" aria-hidden="true"><div class="cursor__dot"></div></div>
+<div class="cursor__ring" id="cursorRing" aria-hidden="true"><span>Drag</span></div>
+
+<!-- ================================= NAV ================================ -->
+<header class="nav" id="nav">
+  <a href="#hero" class="nav__brand">
+    <svg class="nav__mark" viewBox="0 0 40 40" fill="none" stroke="#c9a86a" stroke-width="1.1" aria-hidden="true">
+      <circle cx="20" cy="20" r="18.4" opacity=".45"></circle>
+      <path d="M11 25 L26 10 L29 13 L14 28 Z"></path>
+      <path d="M11 25 L14 28" stroke="#ece6db"></path>
+      <line x1="8" y1="32" x2="16" y2="24" opacity=".5"></line>
+    </svg>
+    <span class="nav__text"><b>SHAFRA</b><small>Est. 1998</small></span>
+  </a>
+
+  <nav class="nav__links" aria-label="Primary">
+    <a class="nav__link" href="#about">Philosophy</a>
+    <a class="nav__link" href="#services">Services</a>
+    <a class="nav__link" href="#gallery">Gallery</a>
+    <a class="nav__link" href="#masters">Masters</a>
+    <a class="nav__link" href="#reviews">Reviews</a>
+  </nav>
+
+  <div class="nav__side">
+    <a class="nav__phone" href="tel:+966500000000">+966 50 000 0000</a>
+    <a class="btn btn--gold btn--sm" href="#booking" data-magnetic>
+      <span class="btn__label"><i>Book a chair</i><i aria-hidden="true">Book a chair</i></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <span class="burger__lines" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============================ MENU OVERLAY ============================ -->
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__pane">
+    <ul class="menu__list">
+      <li class="menu__item"><a class="menu__link" href="#hero"><em>01</em> Home</a></li>
+      <li class="menu__item"><a class="menu__link" href="#about"><em>02</em> Philosophy</a></li>
+      <li class="menu__item"><a class="menu__link" href="#services"><em>03</em> Services</a></li>
+      <li class="menu__item"><a class="menu__link" href="#gallery"><em>04</em> Gallery</a></li>
+      <li class="menu__item"><a class="menu__link" href="#masters"><em>05</em> Masters</a></li>
+      <li class="menu__item"><a class="menu__link" href="#booking"><em>06</em> Booking</a></li>
+    </ul>
+    <div class="menu__foot">
+      <div><h6>Address</h6><p>Prince Muhammad Bin Abdulaziz Rd.<br>Al Sulimaniyah, Riyadh</p></div>
+      <div><h6>Contact</h6><a href="tel:+966500000000">+966 50 000 0000</a><a href="mailto:concierge@shafra.sa">concierge@shafra.sa</a></div>
+      <div><h6>Hours</h6><p>Sat — Thu · 10 AM – 9 PM<br>Friday · 4 PM – 11 PM</p></div>
+    </div>
+  </div>
+  <div class="menu__pane menu__pane--media">
+    <img src="https://images.pexels.com/photos/12339159/pexels-photo-12339159.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=900" alt="A vintage barber chair inside the parlour" loading="lazy" decoding="async">
+    <div class="menu__media-cap"><p class="display">Precision is a language.<br><em>We speak it fluently.</em></p></div>
+  </div>
+</div>
+
+<main>
+
+<!-- ================================= HERO =============================== -->
+<section class="hero" id="hero">
+  <div class="hero__media">
+    <video id="heroVideo" autoplay muted loop playsinline preload="metadata"
+      poster="https://images.pexels.com/photos/10024232/pexels-photo-10024232.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1080&w=1920">
+      <source src="https://videos.pexels.com/video-files/5450149/5450149-uhd_3840_2160_30fps.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="hero__scrim"></div>
+  <div class="hero__ghost" id="heroGhost" aria-hidden="true">SHAFRA</div>
+  <div class="hero__frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+  <div class="shell hero__inner">
+    <div class="hero__eyebrow">
+      <span class="eyebrow" data-hero="eyebrow">Est. 1998 · Riyadh</span>
+      <span class="hero__badge" data-hero="badge"><em aria-hidden="true"></em><span id="openNow">Opening hours</span></span>
+      <span class="hero__badge hero__badge--concept" data-hero="badge2">
+        <em aria-hidden="true"></em>
+        <span>Portfolio Concept</span>
+      </span>
+    </div>
+
+    <h1 class="hero__title">
+      <span class="hero__line" data-split="words">A CUT</span><br>
+      <span class="hero__line hero__line--gold" data-split="words">WORTHY</span><br>
+      <span class="hero__line" data-split="words">OF KINGS</span>
+    </h1>
+
+    <p class="hero__latin" id="heroLatin">Precision, ritual and legacy — one blade at a time.</p>
+
+    <div class="hero__row">
+      <div class="hero__cta">
+        <a class="btn btn--gold" href="#booking" data-magnetic>
+          <span class="btn__label"><i>Book your chair</i><i aria-hidden="true">Book your chair</i></span>
+          <svg class="btn__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 14 L14 2 M5 2h9v9"/></svg>
+        </a>
+        <a class="btn" href="#services" data-magnetic>
+          <span class="btn__label"><i>Explore services</i><i aria-hidden="true">Explore services</i></span>
+        </a>
+      </div>
+      <p class="hero__note" data-hero="note"><span data-years-text>Twenty-eight</span> years of steel and craft. Italian leather chairs, hand-honed razors, and Arabic coffee served before the first strand falls.</p>
+    </div>
+
+    <div class="hero__stats">
+      <div class="stat"><div class="stat__num"><span data-count="dynamic-years">0</span><small>+</small></div><div class="stat__lbl">Years of craft</div></div>
+      <div class="stat"><div class="stat__num"><span data-count="42000">0</span></div><div class="stat__lbl">Cuts delivered</div></div>
+      <div class="stat"><div class="stat__num"><span data-count="12">0</span></div><div class="stat__lbl">Master barbers</div></div>
+      <div class="stat"><div class="stat__num"><span data-count="4.9">0</span><small>/5</small></div><div class="stat__lbl">Guest rating</div></div>
+    </div>
+  </div>
+
+  <div class="hero__scroll" data-hero="scroll"><span>Scroll</span><i aria-hidden="true"></i></div>
+</section>
+
+<!-- ============================== MARQUEE =============================== -->
+<div class="marquee" data-speed="95" id="mq1"></div>
+
+<!-- =============================== PHILOSOPHY =========================== -->
+<section class="section" id="about">
+  <div class="shell">
+    <div class="sec-head">
+      <div class="sec-head__meta"><span class="sec-head__num">01</span><span class="eyebrow" data-reveal>Philosophy</span></div>
+      <h2 class="sec-title" data-split="words">Not a haircut. A ritual.</h2>
+    </div>
+
+    <div class="about__grid">
+      <div class="about__visual" data-parallax="-90">
+        <div class="about__img-wrap">
+          <img id="aboutImg" src="https://images.pexels.com/photos/7195814/pexels-photo-7195814.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=960" alt="Inside the SHAFRA parlour" loading="lazy" decoding="async">
+        </div>
+        <div class="about__float" data-reveal><b data-years-num>28</b><span>Years of craft</span></div>
+      </div>
+
+      <div>
+        <p class="about__quote" data-split="words">“We don't cut hair. We sculpt a man the way a sculptor works stone — one stroke, and it never misses.”</p>
+        <div class="about__body">
+          <p class="lead" data-reveal>The story began in a narrow alley in 1998 with two chairs and a single razor. Today: eight chairs, twelve masters, and a loyalty passed from father to son.</p>
+          <p data-reveal>We never start with the clippers — we start with the conversation. We read the shape of the skull, the growth pattern and the life of the man in front of us, then we decide. That is why every guest leaves with a shape that belongs to no one else.</p>
+        </div>
+        <ul class="pillars">
+          <li class="pillar" data-reveal><em>01</em><div><h4>Consultation before the clippers</h4><p>Ten minutes of analysis before the first strand: hairline, density, face shape and your daily routine.</p></div></li>
+          <li class="pillar" data-reveal><em>02</em><div><h4>Tools sterilised for every guest</h4><p>Every razor, comb and clipper is steam-sterilised in front of you. No exceptions, ever.</p></div></li>
+          <li class="pillar" data-reveal><em>03</em><div><h4>Seven-day cut guarantee</h4><p>If the shape is not right within a week, come back and we re-sculpt it free of charge.</p></div></li>
+          <li class="pillar" data-reveal><em>04</em><div><h4>One master per chair</h4><p>You are never moved between barbers. Your master knows your head the way he knows your name.</p></div></li>
+        </ul>
+        <div class="about__cta" data-reveal>
+          <a class="link-arrow" href="#masters">Meet the masters
+            <svg viewBox="0 0 24 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h22 M18 1l4 4-4 4"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================== SERVICES ============================= -->
+<section class="section section--veil section--line" id="services">
+  <div class="shell">
+    <div class="sec-head">
+      <div class="sec-head__meta"><span class="sec-head__num">02</span><span class="eyebrow" data-reveal>Price list</span></div>
+      <h2 class="sec-title" data-split="words">Services &amp; pricing</h2>
+      <p class="sec-sub" data-reveal>All prices are in Saudi Riyals and include consultation, wash and styling. No hidden fees — ever.</p>
+    </div>
+
+    <div class="svc-list" id="svcList">
+      <article class="svc" data-img="0">
+        <span class="svc__num">01</span>
+        <h3 class="svc__name">The Royal Cut<small>Classic-modern cut with a hand-faded blend and a sculpted hairline</small></h3>
+        <span class="svc__meta"><i aria-hidden="true"></i>45 min</span>
+        <span class="svc__price">220 <small>SAR</small></span>
+        <span class="svc__go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 14 L14 2 M5 2h9v9"/></svg></span>
+      </article>
+
+      <article class="svc" data-img="1">
+        <span class="svc__num">02</span>
+        <h3 class="svc__name">Beard Sculpting<small>Three-dimensional shaping, hot wax and a hand-drawn beard line</small></h3>
+        <span class="svc__meta"><i aria-hidden="true"></i>30 min</span>
+        <span class="svc__price">120 <small>SAR</small></span>
+        <span class="svc__go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 14 L14 2 M5 2h9v9"/></svg></span>
+      </article>
+
+      <article class="svc" data-img="2">
+        <span class="svc__num">03</span>
+        <h3 class="svc__name">Straight Razor Shave<small>Hot towel, classic lather and a honed German blade</small></h3>
+        <span class="svc__meta"><i aria-hidden="true"></i>50 min</span>
+        <span class="svc__price">180 <small>SAR</small></span>
+        <span class="svc__go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 14 L14 2 M5 2h9v9"/></svg></span>
+      </article>
+
+      <article class="svc" data-img="3">
+        <span class="svc__num">04</span>
+        <h3 class="svc__name">Skin &amp; Face Ritual<small>Deep cleanse, steam, Moroccan clay mask and lymphatic massage</small></h3>
+        <span class="svc__meta"><i aria-hidden="true"></i>60 min</span>
+        <span class="svc__price">260 <small>SAR</small></span>
+        <span class="svc__go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 14 L14 2 M5 2h9v9"/></svg></span>
+      </article>
+
+      <article class="svc" data-img="4">
+        <span class="svc__num">05</span>
+        <h3 class="svc__name">Colour &amp; Blending<small>Precise grey coverage with a natural, seamless blend</small></h3>
+        <span class="svc__meta"><i aria-hidden="true"></i>70 min</span>
+        <span class="svc__price">340 <small>SAR</small></span>
+        <span class="svc__go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 14 L14 2 M5 2h9v9"/></svg></span>
+      </article>
+
+      <article class="svc" data-img="5">
+        <span class="svc__num">06</span>
+        <h3 class="svc__name">The Groom Package<small>Cut, shave, skin, styling and a finishing scent — before the big day</small></h3>
+        <span class="svc__meta"><i aria-hidden="true"></i>180 min</span>
+        <span class="svc__price">890 <small>SAR</small></span>
+        <span class="svc__go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 14 L14 2 M5 2h9v9"/></svg></span>
+      </article>
+
+      <article class="svc" data-img="6">
+        <span class="svc__num">07</span>
+        <h3 class="svc__name">Event Styling<small>Long-hold finish with an Italian spray and a wax touch</small></h3>
+        <span class="svc__meta"><i aria-hidden="true"></i>20 min</span>
+        <span class="svc__price">150 <small>SAR</small></span>
+        <span class="svc__go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 14 L14 2 M5 2h9v9"/></svg></span>
+      </article>
+    </div>
+  </div>
+
+  <div class="svc-preview" id="svcPreview" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/39559261/pexels-photo-39559261.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=760&w=600" alt="" loading="lazy" decoding="async">
+    <img src="https://images.pexels.com/photos/18503658/pexels-photo-18503658.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=760&w=600" alt="" loading="lazy" decoding="async">
+    <img src="https://images.pexels.com/photos/10024232/pexels-photo-10024232.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=760&w=600" alt="" loading="lazy" decoding="async">
+    <img src="https://images.pexels.com/photos/4730941/pexels-photo-4730941.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=760&w=600" alt="" loading="lazy" decoding="async">
+    <img src="https://images.pexels.com/photos/39559324/pexels-photo-39559324.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=760&w=600" alt="" loading="lazy" decoding="async">
+    <img src="https://images.pexels.com/photos/7697284/pexels-photo-7697284.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=760&w=600" alt="" loading="lazy" decoding="async">
+    <img src="https://images.pexels.com/photos/12304510/pexels-photo-12304510.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=760&w=600" alt="" loading="lazy" decoding="async">
+  </div>
+</section>
+
+<!-- ================================ GALLERY ============================= -->
+<section class="section gal" id="gallery">
+  <div class="shell">
+    <div class="sec-head">
+      <div class="sec-head__meta"><span class="sec-head__num">03</span><span class="eyebrow" data-reveal>Gallery</span></div>
+      <h2 class="sec-title" data-split="words">Every detail tells a story</h2>
+    </div>
+  </div>
+
+  <div class="gal__viewport" id="galViewport">
+    <div class="gal__track" id="galTrack">
+      <div class="gal__panel gal__panel--text">
+        <span class="eyebrow">Archive</span>
+        <h3>Look. Study.<br>Then book.</h3>
+        <p class="lead">More than 400 looks in our archive. Thirteen of them chosen with care.</p>
+        <a class="link-arrow" href="#booking">Reserve a session
+          <svg viewBox="0 0 24 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h22 M18 1l4 4-4 4"/></svg>
+        </a>
+      </div>
+      <div class="gal__panel"><img src="https://images.pexels.com/photos/7697481/pexels-photo-7697481.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1000&w=750" alt="Straight razor work" loading="lazy" decoding="async"><div class="gal__cap"><span>Razor Work</span><b>One blade, 36 strokes</b></div></div>
+      <div class="gal__panel gal__panel--wide"><img src="https://images.pexels.com/photos/1319461/pexels-photo-1319461.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=1100" alt="Beard trimming detail" loading="lazy" decoding="async"><div class="gal__cap"><span>Beard Sculpt</span><b>Millimetre precision</b></div></div>
+      <div class="gal__panel"><img src="https://images.pexels.com/photos/39559325/pexels-photo-39559325.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1000&w=750" alt="Modern short crop" loading="lazy" decoding="async"><div class="gal__cap"><span>The Crop</span><b>Modern short crop</b></div></div>
+      <div class="gal__panel gal__panel--wide"><img src="https://images.pexels.com/photos/7195806/pexels-photo-7195806.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=1100" alt="The reception lounge" loading="lazy" decoding="async"><div class="gal__cap"><span>The Atelier</span><b>Reception &amp; lounge</b></div></div>
+      <div class="gal__panel"><img src="https://images.pexels.com/photos/11333875/pexels-photo-11333875.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1000&w=750" alt="Clipper fade in progress" loading="lazy" decoding="async"><div class="gal__cap"><span>The Fade</span><b>No lines, no seams</b></div></div>
+      <div class="gal__panel"><img src="https://images.pexels.com/photos/4730941/pexels-photo-4730941.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1000&w=750" alt="Hot shaving lather" loading="lazy" decoding="async"><div class="gal__cap"><span>The Lather</span><b>Classic hot lather</b></div></div>
+      <div class="gal__panel gal__panel--wide"><img src="https://images.pexels.com/photos/31840003/pexels-photo-31840003.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=1100" alt="Barbering tools" loading="lazy" decoding="async"><div class="gal__cap"><span>Tools</span><b>Sterilised for every guest</b></div></div>
+      <div class="gal__panel"><img src="https://images.pexels.com/photos/4625621/pexels-photo-4625621.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1000&w=750" alt="A grooming session" loading="lazy" decoding="async"><div class="gal__cap"><span>The Ritual</span><b>Full grooming session</b></div></div>
+      <div class="gal__panel gal__panel--wide"><img src="https://images.pexels.com/photos/12304510/pexels-photo-12304510.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=1100" alt="Close-up of a finished cut" loading="lazy" decoding="async"><div class="gal__cap"><span>Detail</span><b>The last two strands</b></div></div>
+      <div class="gal__panel"><img src="https://images.pexels.com/photos/4625626/pexels-photo-4625626.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1000&w=750" alt="A classic cut" loading="lazy" decoding="async"><div class="gal__cap"><span>Classic</span><b>A timeless cut</b></div></div>
+      <div class="gal__panel"><img src="https://images.pexels.com/photos/39559324/pexels-photo-39559324.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1000&w=750" alt="Fade with a sculpted beard" loading="lazy" decoding="async"><div class="gal__cap"><span>Sharp</span><b>Fade with a hard beard</b></div></div>
+      <div class="gal__panel gal__panel--wide"><img src="https://images.pexels.com/photos/12339159/pexels-photo-12339159.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=1100" alt="The seventh barber chair" loading="lazy" decoding="async"><div class="gal__cap"><span>Chair No. 7</span><b>The seventh chair</b></div></div>
+    </div>
+  </div>
+  <div class="gal__bar"><i id="galBar"></i></div>
+</section>
+
+<!-- ================================ MASTERS ============================= -->
+<section class="section section--veil section--line" id="masters">
+  <div class="shell">
+    <div class="sec-head">
+      <div class="sec-head__meta"><span class="sec-head__num">04</span><span class="eyebrow" data-reveal>Masters</span></div>
+      <h2 class="sec-title" data-split="words">Hands that never miss</h2>
+      <p class="sec-sub" data-reveal>Twelve masters in total. Each trained for four years before touching a guest's head. Meet four of them.</p>
+    </div>
+
+    <div class="masters__grid">
+      <article class="master" data-tilt data-reveal>
+        <div class="master__img">
+          <span class="master__tag">Founder</span>
+          <img src="https://images.pexels.com/photos/5337979/pexels-photo-5337979.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1000&w=750" alt="Khalid Al-Shammari, master barber" loading="lazy" decoding="async">
+        </div>
+        <div class="master__body">
+          <span class="master__role">Classic Cuts</span>
+          <h3 class="master__name">Khalid Al-Shammari</h3>
+          <p class="master__spec">26 years with the scissors. Trained at the Naples School of Traditional Barbering. Speaks little, cuts a lot.</p>
+          <button class="btn btn--sm master__book" type="button"><span class="btn__label"><i>Book Khalid</i><i aria-hidden="true">Book Khalid</i></span></button>
+        </div>
+      </article>
+
+      <article class="master" data-tilt data-reveal>
+        <div class="master__img">
+          <span class="master__tag">Beard Specialist</span>
+          <img src="https://images.pexels.com/photos/3998391/pexels-photo-3998391.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1000&w=750" alt="Ibrahim Al-Otaibi, beard specialist" loading="lazy" decoding="async">
+        </div>
+        <div class="master__body">
+          <span class="master__role">Beard &amp; Moustache</span>
+          <h3 class="master__name">Ibrahim Al-Otaibi</h3>
+          <p class="master__spec">An artist of proportions. He draws a beard line the way an architect draws a plan — with a ruler.</p>
+          <button class="btn btn--sm master__book" type="button"><span class="btn__label"><i>Book Ibrahim</i><i aria-hidden="true">Book Ibrahim</i></span></button>
+        </div>
+      </article>
+
+      <article class="master" data-tilt data-reveal>
+        <div class="master__img">
+          <span class="master__tag">Fade Architect</span>
+          <img src="https://images.pexels.com/photos/4625643/pexels-photo-4625643.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1000&w=750" alt="Yousef Hamdan, fade specialist" loading="lazy" decoding="async">
+        </div>
+        <div class="master__body">
+          <span class="master__role">Modern Fades</span>
+          <h3 class="master__name">Yousef Hamdan</h3>
+          <p class="master__spec">No lines, no seams, no visible transition. He says the machine does the work, but the hand decides.</p>
+          <button class="btn btn--sm master__book" type="button"><span class="btn__label"><i>Book Yousef</i><i aria-hidden="true">Book Yousef</i></span></button>
+        </div>
+      </article>
+
+      <article class="master" data-tilt data-reveal>
+        <div class="master__img">
+          <span class="master__tag">Skin Therapist</span>
+          <img src="https://images.pexels.com/photos/7697395/pexels-photo-7697395.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1000&w=750" alt="Saud Al-Qahtani, skin therapist" loading="lazy" decoding="async">
+        </div>
+        <div class="master__body">
+          <span class="master__role">Scalp &amp; Skin</span>
+          <h3 class="master__name">Saud Al-Qahtani</h3>
+          <p class="master__spec">Degree in skin therapy. He treats the scalp first and only then allows anyone near the hair.</p>
+          <button class="btn btn--sm master__book" type="button"><span class="btn__label"><i>Book Saud</i><i aria-hidden="true">Book Saud</i></span></button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TESTIMONIALS ========================== -->
+<section class="section quotes" id="reviews">
+  <div class="shell">
+    <div class="sec-head">
+      <div class="sec-head__meta"><span class="sec-head__num">05</span><span class="eyebrow" data-reveal>Guest book</span></div>
+      <h2 class="sec-title" data-split="words">42,000 guests, one verdict</h2>
+    </div>
+
+    <div class="quotes__stage" id="quoteStage">
+      <blockquote class="quote is-active">
+        <div class="quote__mark" aria-hidden="true">”</div>
+        <p class="quote__text">My father sat in that chair in 2003. I sit in it now. This is not a barbershop — it is an inheritance.</p>
+        <div class="quote__by">
+          <img src="https://images.pexels.com/photos/39559325/pexels-photo-39559325.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=160&w=160" alt="" loading="lazy" decoding="async">
+          <div><b>Abdulaziz Al-Harbi</b><span>Guest since 2011</span></div>
+          <div class="quote__stars" aria-label="5 out of 5">★★★★★</div>
+        </div>
+      </blockquote>
+
+      <blockquote class="quote">
+        <div class="quote__mark" aria-hidden="true">”</div>
+        <p class="quote__text">I have been to London, Paris and New York. Nobody's razor is smoother than Khalid's. Two weeks of it.</p>
+        <div class="quote__by">
+          <img src="https://images.pexels.com/photos/30873846/pexels-photo-30873846.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=160&w=160" alt="" loading="lazy" decoding="async">
+          <div><b>Faisal Al-Dosari</b><span>Entrepreneur</span></div>
+          <div class="quote__stars" aria-label="5 out of 5">★★★★★</div>
+        </div>
+      </blockquote>
+
+      <blockquote class="quote">
+        <div class="quote__mark" aria-hidden="true">”</div>
+        <p class="quote__text">They brought me in three hours before my wedding. I walked out saying: no one else touches my head.</p>
+        <div class="quote__by">
+          <img src="https://images.pexels.com/photos/39559324/pexels-photo-39559324.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=160&w=160" alt="" loading="lazy" decoding="async">
+          <div><b>Rashid Al-Mutairi</b><span>Groom package</span></div>
+          <div class="quote__stars" aria-label="5 out of 5">★★★★★</div>
+        </div>
+      </blockquote>
+
+      <blockquote class="quote">
+        <div class="quote__mark" aria-hidden="true">”</div>
+        <p class="quote__text">The consultation alone is worth the price. One skin session with Saud changed the shape of my face.</p>
+        <div class="quote__by">
+          <img src="https://images.pexels.com/photos/12304510/pexels-photo-12304510.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=160&w=160" alt="" loading="lazy" decoding="async">
+          <div><b>Mohammed Al-Omari</b><span>Dentist</span></div>
+          <div class="quote__stars" aria-label="5 out of 5">★★★★★</div>
+        </div>
+      </blockquote>
+    </div>
+
+    <div class="quotes__nav">
+      <button class="quotes__btn" id="quotePrev" aria-label="Previous review">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 8H2 M6 4l-4 4 4 4"/></svg>
+      </button>
+      <button class="quotes__btn" id="quoteNext" aria-label="Next review">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h12 M10 4l4 4-4 4"/></svg>
+      </button>
+      <div class="quotes__dots" id="quoteDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================= BOOKING ============================ -->
+<section class="section book" id="booking">
+  <div class="shell">
+    <div class="sec-head">
+      <div class="sec-head__meta"><span class="sec-head__num">06</span><span class="eyebrow" data-reveal>Reservation</span></div>
+      <h2 class="sec-title" data-split="words">Your chair is waiting</h2>
+      <p class="sec-sub" data-reveal>Send the form and our concierge will confirm within 15 minutes. Or simply call us. <em>(Demo only — no reservation is actually submitted.)</em></p>
+    </div>
+
+    <div class="book__grid">
+      <form class="form" id="bookForm" novalidate>
+        <div class="form__row">
+          <div class="field">
+            <label class="field__lbl" for="fName">Full name <b>*</b></label>
+            <input type="text" id="fName" name="name" placeholder="Abdullah Al-Zahrani" autocomplete="name" maxlength="60" required>
+            <span class="field__err">Please enter at least two characters.</span>
+          </div>
+          <div class="field">
+            <label class="field__lbl" for="fPhone">Mobile number <b>*</b></label>
+            <input type="tel" id="fPhone" name="phone" placeholder="05XXXXXXXX" autocomplete="tel" inputmode="tel" maxlength="20" required>
+            <span class="field__err">Enter a valid Saudi mobile number.</span>
+          </div>
+        </div>
+
+        <div class="form__row">
+          <div class="field">
+            <label class="field__lbl" for="fService">Service <b>*</b></label>
+            <select id="fService" name="service" required>
+              <option value="">Choose a service…</option>
+              <option value="The Royal Cut">The Royal Cut · 220 SAR</option>
+              <option value="Beard Sculpting">Beard Sculpting · 120 SAR</option>
+              <option value="Straight Razor Shave">Straight Razor Shave · 180 SAR</option>
+              <option value="Skin &amp; Face Ritual">Skin &amp; Face Ritual · 260 SAR</option>
+              <option value="Colour &amp; Blending">Colour &amp; Blending · 340 SAR</option>
+              <option value="The Groom Package">The Groom Package · 890 SAR</option>
+              <option value="Event Styling">Event Styling · 150 SAR</option>
+            </select>
+            <span class="field__err">Choose a service to continue.</span>
+          </div>
+          <div class="field">
+            <label class="field__lbl" for="fMaster">Master barber</label>
+            <select id="fMaster" name="master">
+              <option value="">Any available master</option>
+              <option value="Khalid Al-Shammari">Khalid Al-Shammari</option>
+              <option value="Ibrahim Al-Otaibi">Ibrahim Al-Otaibi</option>
+              <option value="Yousef Hamdan">Yousef Hamdan</option>
+              <option value="Saud Al-Qahtani">Saud Al-Qahtani</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form__row">
+          <div class="field">
+            <label class="field__lbl" for="fDate">Date <b>*</b></label>
+            <input type="date" id="fDate" name="date" required>
+            <span class="field__err">Pick a date from today onwards.</span>
+          </div>
+          <div class="field">
+            <label class="field__lbl" for="fTime">Time <b>*</b></label>
+            <select id="fTime" name="time" required>
+              <option value="">Choose a time…</option>
+              <option value="10:00">10:00 AM</option>
+              <option value="11:30">11:30 AM</option>
+              <option value="13:00">1:00 PM</option>
+              <option value="16:00">4:00 PM</option>
+              <option value="17:30">5:30 PM</option>
+              <option value="19:00">7:00 PM</option>
+              <option value="20:30">8:30 PM</option>
+            </select>
+            <span class="field__err">Choose an available time.</span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field__lbl" for="fNotes">Notes</label>
+          <textarea id="fNotes" name="notes" placeholder="Anything your master should know: sensitivity, desired length, an occasion coming up…" maxlength="400"></textarea>
+        </div>
+
+        <div>
+          <button class="btn btn--gold btn--wide" type="submit" id="bookSubmit" data-magnetic>
+            <span class="btn__label"><i>Confirm reservation</i><i aria-hidden="true">Confirm reservation</i></span>
+            <svg class="btn__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 14 L14 2 M5 2h9v9"/></svg>
+          </button>
+          <p class="form__note">By sending this form you agree to our 24-hour cancellation policy. This is a portfolio demo — no data is stored or sent.</p>
+        </div>
+      </form>
+
+      <aside class="book__side">
+        <div class="book__card" data-reveal>
+          <h5>Opening hours</h5>
+          <ul class="hours" id="hoursList">
+            <li data-day="6"><span>Saturday</span><span>10 AM — 9 PM</span></li>
+            <li data-day="0"><span>Sunday</span><span>10 AM — 9 PM</span></li>
+            <li data-day="1"><span>Monday</span><span>10 AM — 9 PM</span></li>
+            <li data-day="2"><span>Tuesday</span><span>10 AM — 9 PM</span></li>
+            <li data-day="3"><span>Wednesday</span><span>10 AM — 9 PM</span></li>
+            <li data-day="4"><span>Thursday</span><span>10 AM — 9 PM</span></li>
+            <li data-day="5"><span>Friday</span><span>4 PM — 11 PM</span></li>
+          </ul>
+          <p class="status" id="statusPill"><i aria-hidden="true"></i><span id="statusText">—</span></p>
+        </div>
+
+        <figure class="book__map" data-reveal>
+          <img src="https://images.pexels.com/photos/7697284/pexels-photo-7697284.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=1100" alt="Inside the parlour" loading="lazy" decoding="async">
+          <figcaption>Prince Muhammad Bin Abdulaziz Rd, Al Sulimaniyah, Riyadh · Free valet parking for guests</figcaption>
+        </figure>
+
+        <div class="book__card" data-reveal>
+          <h5>Direct line</h5>
+          <p class="book__tel"><a href="tel:+966500000000">+966 50 000 0000</a></p>
+          <p class="book__hint">Concierge available 9 AM – 10 PM · calls and WhatsApp</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================================== FOOTER =========================== -->
+<footer class="footer">
+  <div class="marquee marquee--gold" data-speed="140" id="mq2"></div>
+
+  <div class="footer__word" id="footerWord" aria-hidden="true">SHAFRA</div>
+
+  <div class="footer__grid">
+    <div class="footer__col">
+      <div class="footer__brand">
+        <svg class="nav__mark" viewBox="0 0 40 40" fill="none" stroke="#c9a86a" stroke-width="1.1" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.4" opacity=".45"></circle>
+          <path d="M11 25 L26 10 L29 13 L14 28 Z"></path>
+        </svg>
+        <span class="nav__text"><b>SHAFRA</b><small>Est. 1998</small></span>
+      </div>
+      <p class="footer__tagline">Luxury barbershop &amp; shave parlour concept — designed as a portfolio piece to showcase motion, layout and interaction design.</p>
+    </div>
+
+    <div class="footer__col">
+      <h6>Explore</h6>
+      <a href="#about">Philosophy</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#masters">Masters</a><a href="#booking">Booking</a>
+    </div>
+
+    <div class="footer__col">
+      <h6>Services</h6>
+      <a href="#services">The Royal Cut</a><a href="#services">Beard Sculpting</a><a href="#services">Straight Razor Shave</a><a href="#services">Skin Ritual</a><a href="#services">Groom Package</a>
+    </div>
+
+    <div class="footer__col">
+      <h6>Contact</h6>
+      <p>Prince Muhammad Bin Abdulaziz Rd.<br>Al Sulimaniyah, Riyadh 12333</p>
+      <a href="tel:+966500000000">+966 50 000 0000</a>
+      <a href="mailto:concierge@shafra.sa">concierge@shafra.sa</a>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <span>© <span id="year">2026</span> SHAFRA · Portfolio concept design</span>
+    <div class="socials">
+      <a href="#" aria-label="Instagram (demo link)" title="Demo link" data-demo-link><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="#" aria-label="TikTok (demo link)" title="Demo link" data-demo-link><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 4c.6 2.2 2.2 3.6 4.5 3.8"/></svg></a>
+      <a href="#" aria-label="WhatsApp (demo link)" title="Demo link" data-demo-link><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 12a8 8 0 1 1-3.2-6.4"/><path d="M4 20l1.4-3.6"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg></a>
+      <a href="#" aria-label="Snapchat (demo link)" title="Demo link" data-demo-link><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3c2.6 0 4 2 4 4.5V10c1 .2 2 .5 2 .8 0 .8-1.7 1-2.6 1.3.6 1.4 2 2.4 3.6 2.7-.6 1-2.3 1.2-3.6 1.2-.3 1-1.6 1.5-3.4 1.5s-3.1-.5-3.4-1.5c-1.3 0-3-.2-3.6-1.2 1.6-.3 3-1.3 3.6-2.7C8.7 11.8 7 11.6 7 10.8c0-.3 1-.6 2-.8V7.5C9 5 10.4 3 12 3z"/></svg></a>
+    </div>
+    <span class="footer__disclaimer">Concept design · Portfolio project · Not a real business</span>
+  </div>
+</footer>
+
+</main>
+
+<!-- ================================== TOAST ============================= -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <div class="toast__icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 8.5 6 12.5 14 4"/></svg></div>
+  <div><b id="toastTitle">Demo reservation received</b><p id="toastBody">—</p></div>
+</div>
+
+<!-- =============================== LIBRARIES ============================ -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
